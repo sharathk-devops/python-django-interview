@@ -1,0 +1,6 @@
+-- Q5: Second-Highest Distinct Salary (Target: ~4 minutes)
+-- Using the employees table in schema.sql:
+-- Write a query to find the second-highest DISTINCT salary.
+-- (Note: Meera and Karthik both earn 75000 — your query must handle ties.)
+--
+-- Write your SQL query below:

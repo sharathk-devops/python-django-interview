@@ -1,0 +1,6 @@
+-- Q4: SQL JOIN & GROUP BY (Target: ~4 minutes)
+-- Using the tables in schema.sql:
+-- Write a query to display each department name, the total number of
+-- employees in that department, and the maximum salary in that department.
+--
+-- Write your SQL query below:
