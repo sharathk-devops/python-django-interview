@@ -1,4 +1,4 @@
-# Live Technical Interview — Abin Prem T
+# Live Technical Interview
 **Role:** Python Django Intern — Aforro (Bangalore, WFO)
 **Total Time:** ~20 Minutes (3–4 minutes per question)
 
